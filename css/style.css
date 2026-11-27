@@ -5,6 +5,7 @@
    ============================================================ */
 
 :root {
+  --color-scheme: light;
   --crimson: #8e1f3c;
   --crimson-deep: #6d1630;
   --gold: #c9a24b;
@@ -186,7 +187,7 @@ h3 {
   background:
     radial-gradient(120% 90% at 50% 0%, #c9a24b2e, transparent 50%),
     linear-gradient(180deg, rgba(250, 245, 234, 0.6), rgba(253, 250, 243, 1.0)),
-    url("../assets/image/background.jpg") top/ cover no-repeat;
+    url("../assets/image/background.jpg") 50% 20% / cover no-repeat;
   overflow: hidden;
 }
 

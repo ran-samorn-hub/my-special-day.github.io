@@ -109,7 +109,7 @@ function startAudio() {
 
 
 
-// window.addEventListener("load", () => {
+
 startAudio();
 player.play().then(() => {
   hasStarted = true;
@@ -121,24 +121,5 @@ player.play().then(() => {
   document.addEventListener("keydown", startAudio);
   document.addEventListener("touchmove", startAudio);
 });
-// });
 
-// // Try autoplay; if the browser blocks it, start on first user interaction
-// window.addEventListener("load", () => {
-//   player.play().catch(() => {
-//     const unlock = () => {
-//       player.play().then(() => {
-//         document.removeEventListener("pointerdown", unlock);
-//         document.removeEventListener("keydown", unlock);
-//         document.removeEventListener("mousedown", unlock);
-//         document.removeEventListener("mousemove", unlock);
-//       }).catch(() => { });
-//     };
-
-//     document.addEventListener("pointerdown", unlock);
-//     document.addEventListener("keydown", unlock);
-//     document.addEventListener("mousedown", unlock);
-//     document.addEventListener("mousemove", unlock);
-//   });
-// });
 
