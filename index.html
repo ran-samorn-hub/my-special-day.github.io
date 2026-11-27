@@ -1,27 +1,305 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="km">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Application</title>
-    <style>
-        h1 {
-            color: aqua;
-            font-size: 50;
-            background-color: black;
-            align-items: center;
-            justify-self: center;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ពិធីកត់ចំណងដៃ សំអ៊ន &amp; សុដា</title>
+  <meta name="description" content="ការស្វាគមន៍ចូលរួមពិធីមង្គលការរបស់ សំអ៊ន និង សុដា" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Moul&family=Noto+Sans+Khmer:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 
 <body>
-    <dev>
-        <h1>Hello Here is my app</h1>
-        <img src="https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-fall-nature-scenery-free-image.jpeg?w=2210&quality=70"
-            alt="my_image">
-    </dev>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="top">
+    <nav class="nav__inner">
+      <a class="nav__brand" href="#top">រ៉ាន សំអ៊ន <span class="nav__amp"><svg class="heart" viewBox="0 0 32 29"
+            aria-hidden="true">
+            <path
+              d="M16 28C8 20 2 15 2 9 2 4.5 5.5 1 9.5 1 13 1 15.2 3 16 5.2 16.8 3 19 1 22.5 1 26.5 1 30 4.5 30 9 30 15 24 20 16 28Z" />
+          </svg></span>ហ៊េល សុដា</a>
+      <ul class="nav__links">
+        <li><a href="#countdown">រាប់ថ្ងៃ</a></li>
+        <li><a href="#story">ប្រវត្តិ</a></li>
+        <li><a href="#schedule">កម្មវិធី</a></li>
+        <li><a href="#gallery">រូបថត</a></li>
+        <li><a href="#venue">ទីតាំង</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="បើកម៉ឺនុយ" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero__areca hero__areca--tl" aria-hidden="true"></div>
+    <div class="hero__areca hero__areca--br" aria-hidden="true"></div>
+    <div class="hero__flower hero__flower--tr" aria-hidden="true"></div>
+    <div class="hero__flower hero__flower--bl" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">ពិធីមង្គលការ</p>
+
+      <!-- <svg class="hero__lotus" viewBox="0 0 200 120" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M100 112 C 70 96 58 70 62 44 C 80 58 92 80 100 112 Z" />
+          <path d="M100 112 C 130 96 142 70 138 44 C 120 58 108 80 100 112 Z" />
+          <path d="M100 112 C 40 104 24 80 22 56 C 52 60 78 82 100 112 Z" />
+          <path d="M100 112 C 160 104 176 80 178 56 C 148 60 122 82 100 112 Z" />
+          <path d="M100 112 C 92 74 92 48 100 20 C 108 48 108 74 100 112 Z" />
+        </g>
+      </svg> -->
+
+      <h1 class="hero__names">
+        សំអ៊ន <span class="hero__amp"><svg class="heart" viewBox="0 0 32 29" aria-hidden="true">
+            <path
+              d="M16 28C8 20 2 15 2 9 2 4.5 5.5 1 9.5 1 13 1 15.2 3 16 5.2 16.8 3 19 1 22.5 1 26.5 1 30 4.5 30 9 30 15 24 20 16 28Z" />
+          </svg></span> សុដា
+      </h1>
+
+      <p class="hero__date">
+        <span class="hero__date-num">១៦ មករា ២០២៧</span>
+      </p>
+      <p class="hero__invite">
+        យើងខ្ញុំសូមគោរពអញ្ជើញ ទ្រង់ឯកឧត្តម លោកឧកញ៉ា លោកជំទាវ លោកស្រី អ្នកនាងកញ្ញា និងប្រិយមិត្តទាំងអស់ អញ្ជើញចូលរួម
+        ជាភ្ញៀវកិត្តិយស ចម្រើនជោគជ័យ សិរីសួស្តីជ័យ មង្គលក្នុងពិធី រៀបអាពាហ៍ពិពាហ៍ ដល់កូនប្រុស កូនស្រី របស់យើងខ្ញុំ
+      </p>
+    </div>
+    <!-- <div class="hero__ornament hero__ornament--bottom" aria-hidden="true"></div> -->
+  </section>
+
+  <div class="divider" aria-hidden="true"><span class="divider__leaf"></span></div>
+
+  <!-- ===================== COUNTDOWN ===================== -->
+  <section class="section section--crimson" id="countdown">
+    <div class="deco deco-areca deco--tl" aria-hidden="true"></div>
+    <div class="deco deco-flower deco--br" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section__head">
+        <span class="section__rule"></span>
+        <h2 class="section__title">រាប់ថយទៅថ្ងៃមង្គល</h2>
+        <span class="section__rule"></span>
+      </div>
+      <div class="countdown" role="timer" aria-label="ការរាប់ថ្ងៃរំពឹងទុក">
+        <div class="countdown__item">
+          <span class="countdown__num" id="cd-days">០០</span>
+          <span class="countdown__label">ថ្ងៃ</span>
+        </div>
+        <div class="countdown__item">
+          <span class="countdown__num" id="cd-hours">០០</span>
+          <span class="countdown__label">ម៉ោង</span>
+        </div>
+        <div class="countdown__item">
+          <span class="countdown__num" id="cd-mins">០០</span>
+          <span class="countdown__label">នាទី</span>
+        </div>
+        <div class="countdown__item">
+          <span class="countdown__num" id="cd-secs">០០</span>
+          <span class="countdown__label">វិនាទី</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"><span class="divider__leaf"></span></div>
+
+  <!-- ===================== STORY / TIMELINE ===================== -->
+  <section class="section" id="story">
+    <div class="deco deco-areca deco--tl" aria-hidden="true"></div>
+    <div class="deco deco-flower deco--br" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section__head">
+        <span class="section__rule"></span>
+        <h2 class="section__title">ប្រវត្តិស្នេហាយើងទាំងពីរ</h2>
+        <span class="section__rule"></span>
+      </div>
+      <p class="section__lead">
+        ចាប់ពីថ្ងៃដំបូងដែលយើងជួបគ្នា រហូតដល់ថ្ងៃនេះ វាជារឿងរ៉ាវនៃក្តីស្រឡាញ់។
+      </p>
+      <ol class="timeline">
+        <li class="timeline__item">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">២០១៩</span>
+            <h3 class="timeline__title">ថ្ងៃដំបូងជួបគ្នា</h3>
+            <p class="timeline__text">ពួកយើងជាមិត្តរួមថ្នាក់ និងអង្គុយតុជាមួយគ្នា ពេលយើងរៀនថ្នាក់ទី១២</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">២០២២</span>
+            <h3 class="timeline__title">ភ្ជាប់និស្ស័យ ស្តីដណ្តឹង</h3>
+            <p class="timeline__text">យើងសម្រេចចិត្តនិងកំណត់ថ្ងៃភ្ជាប់ពាក្យ</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">២០២៧</span>
+            <h3 class="timeline__title">ថ្ងៃអាពាហ៍ពិពាហ៍</h3>
+            <p class="timeline__text">ពួកយើងបានកំណត់ថ្ងៃអាពាហ៍ពិពាហ៍ ដើម្បីសាងគ្រួសាររួមគ្នា
+            </p>
+          </div>
+        </li>
+        <!-- <li class="timeline__item">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">២០២៧</span>
+            <h3 class="timeline__title">ថ្ងៃមង្គលការ</h3>
+            <p class="timeline__text">ហើយឥឡូវនេះ យើងរំពឹងថា នឹងទទួលបានការពរសេចក្ដីស្រឡាញ់ពីអ្នកនៅថ្ងៃមង្គលការរបស់យើង។
+            </p>
+          </div>
+        </li> -->
+      </ol>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"><span class="divider__leaf"></span></div>
+
+  <!-- ===================== SCHEDULE ===================== -->
+  <section class="section section--cream" id="schedule">
+    <div class="deco deco-areca deco--tl" aria-hidden="true"></div>
+    <div class="deco deco-flower deco--br" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section__head">
+        <span class="section__rule"></span>
+        <h2 class="section__title">កម្មវិធីអាពាហ៍ពិពាហ៍</h2>
+        <span class="section__rule"></span>
+      </div>
+
+      <article class="schedule__item">
+        <time class="schedule__time" datetime="14:00">១៤:០០</time>
+        <div class="schedule__body">
+          <h3 class="schedule__title">ចាប់ផ្តើមរៀបចំកម្មវិធី</h3>
+          <p class="schedule__text">រៀបចំតុ ម្ហូបផ្សេងៗ ដើម្បីត្រៀមទទួលភ្ញៀវកិត្តយសទាំងអស់ បានកក់ក្តៅនិងសមរម្យ</p>
+        </div>
+      </article>
+      <article class="schedule__item">
+        <time class="schedule__time" datetime="17:00">១៧:០០</time>
+        <div class="schedule__body">
+          <h3 class="schedule__title">ពិធីចូលរួមនិងទទួលទានអាហា</h3>
+          <p class="schedule__text">ចាប់ផ្តើមទទួលភ្ញៀវ កិត្តិយស</p>
+        </div>
+      </article>
+      <article class="schedule__item">
+        <time class="schedule__time" datetime="21:00">២១:០០</time>
+        <div class="schedule__body">
+          <h3 class="schedule__title">រាំលេង កំសាន្ត</h3>
+          <p class="schedule__text">អញ្ជើញ ភ្ញៀវកិត្តយសទាំងអស់គ្នា រាំលេងកំសាន្ត</p>
+        </div>
+      </article>
+    </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"><span class="divider__leaf"></span></div>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__rule"></span>
+        <h2 class="section__title">កម្រងរូបភាពរបស់ពួកយើង</h2>
+        <span class="section__rule"></span>
+      </div>
+      <div class="gallery">
+        <figure class="gallery__item">
+          <div class="gallery__ph gallery__ph--1"><img src="assets/image/my-photo/1.jpg" alt="aa1"></div>
+          <figcaption>រូបភាពទី១</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <div class="gallery__ph gallery__ph--2"><img src="assets/image/my-photo/2.jpg" alt="aa1"></div>
+          <figcaption>រូបភាពទី២</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <div class="gallery__ph gallery__ph--3"><img src="assets/image/my-photo/3.jpg" alt="aa1"></div>
+          <figcaption>រូបភាពទី៣</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <div class="gallery__ph gallery__ph--4"><img src="assets/image/my-photo/4.jpg" alt="aa1"></div>
+          <figcaption>រូបភាពទី៤</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <div class="gallery__ph gallery__ph--5"><img src="assets/image/my-photo/5.jpg" alt="aa1"></div>
+          <figcaption>រូបភាពទី៥</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <div class="gallery__ph gallery__ph--6"><img src="assets/image/my-photo/6.jpg" alt="aa1"></div>
+          <figcaption>រូបភាពទី៦</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"><span class="divider__leaf"></span></div>
+
+  <!-- ===================== VENUE & MAP ===================== -->
+  <section class="section section--cream" id="venue">
+    <div class="deco deco-areca deco--tl" aria-hidden="true"></div>
+    <div class="deco deco-flower deco--br" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section__head">
+        <span class="section__rule"></span>
+        <h2 class="section__title">ទីតាំងពិធី</h2>
+        <span class="section__rule"></span>
+      </div>
+      <div class="venue">
+        <div class="venue__info">
+          <h3 class="venue__name">អាសយដ្ឋានកម្មវិធី</h3>
+          <address class="venue__addr">
+            ភូមិព្រៃបឹង ឃុំម៉ឺនជ័យ
+            <br />
+            ស្រុករំដួល ខេត្តស្វាយរៀង
+          </address>
+          <div class="venue__meta">
+            <p><strong>ថ្ងៃ:</strong> ថ្ងៃសៅរ៍ ៩កើត ខែបុស្ស ឆ្នាំមមី អដ្ឋស័ក ពុទ្ធសករាជ ២៥៧០ ត្រូវនឹងថ្ងៃទី ១៦ ខែមករា
+              ឆ្នាំ ២០២៧</p>
+            <p><strong>ម៉ោង:</strong> ម៉ោង ០៥:៣០ ល្ងាច</p>
+          </div>
+          <a class="btn btn--crimson" target="_blank" rel="noopener"
+            href="https://www.google.com/maps/search/?api=1&query=11.254506229188097,105.77653440848279">
+            មើលផែនទី
+          </a>
+        </div>
+        <div class="venue__map">
+          <iframe title="ផែនទីទីតាំងពិធី"
+            src="https://www.google.com/maps?q=11.254506229188097,105.77653440848279&output=embed" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__lotus" aria-hidden="true">
+      <svg viewBox="0 0 200 120">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M100 112 C 70 96 58 70 62 44 C 80 58 92 80 100 112 Z" />
+          <path d="M100 112 C 130 96 142 70 138 44 C 120 58 108 80 100 112 Z" />
+          <path d="M100 112 C 40 104 24 80 22 56 C 52 60 78 82 100 112 Z" />
+          <path d="M100 112 C 160 104 176 80 178 56 C 148 60 122 82 100 112 Z" />
+          <path d="M100 112 C 92 74 92 48 100 20 C 108 48 108 74 100 112 Z" />
+        </g>
+      </svg>
+    </div>
+    <p class="footer__names">សំអ៊ន <svg class="heart" viewBox="0 0 32 29" aria-hidden="true">
+        <path
+          d="M16 28C8 20 2 15 2 9 2 4.5 5.5 1 9.5 1 13 1 15.2 3 16 5.2 16.8 3 19 1 22.5 1 26.5 1 30 4.5 30 9 30 15 24 20 16 28Z" />
+      </svg> សុដា</p>
+    <p class="footer__date">១៦ មករា ២០២៧</p>
+    <p class="footer__copy">© ២០២៧ សំអ៊ន &amp; សុដា</p>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 
 </html>

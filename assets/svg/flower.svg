@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <path id="fk-petal" d="M100 100 C 84 84 82 52 100 27 C 118 52 116 84 100 100 Z"/>
+  </defs>
+  <g fill="#dcbf72" stroke="#b8912f" stroke-width="2" stroke-linejoin="round">
+    <use href="#fk-petal"/>
+    <use href="#fk-petal" transform="rotate(60 100 100)"/>
+    <use href="#fk-petal" transform="rotate(120 100 100)"/>
+    <use href="#fk-petal" transform="rotate(180 100 100)"/>
+    <use href="#fk-petal" transform="rotate(240 100 100)"/>
+    <use href="#fk-petal" transform="rotate(300 100 100)"/>
+  </g>
+  <circle cx="100" cy="100" r="15" fill="#8e1f3c"/>
+  <circle cx="100" cy="100" r="6" fill="#e6cf8b"/>
+</svg>
